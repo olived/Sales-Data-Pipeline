@@ -1,0 +1,21 @@
+produto_codigo;produto_nome;categoria
+P001;Cafeteira X         ;Eletro    
+P002;Filtro de Café      ;Cozinha   
+P003;Moedor Slim         ;Eletro    
+P001;Cafeteira X         ;Eletro    
+P999;Desconhecido        ;Outros    
+P004;Liquidificador Turbo;Eletro    
+P005;Torradeira Pop      ;Cozinha   
+P002;Filtro de Café      ;Cozinha   
+P006;Mixer Power         ;Eletro    
+P007;Panela Elétrica     ;Cozinha   
+P001;Cafeteira X         ;Eletro    
+P008;Batedeira Light     ;Eletro    
+P005;Torradeira Pop      ;Cozinha   
+P009;Sanduicheira Duo    ;Cozinha   
+P010;Copo Térmico        ;Utilidades
+P011;Escorredor Inox     ;Utilidades
+P003;Moedor Slim         ;Eletro    
+P009;Sanduicheira Duo    ;Cozinha   
+P004;Liquidificador Turbo;Eletro    
+P002;Filtro de Café      ;Cozinha   

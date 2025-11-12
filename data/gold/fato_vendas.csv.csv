@@ -1,0 +1,21 @@
+id_venda;produto_codigo;produto_nome;preco_unitario;quantidade;desconto_pct;data_venda_padronizada;valor_bruto;valor_desconto;valor_liquido
+1;P001;Cafeteira X         ;199.9;1;0.00% ;2025-08-10;200;0;200
+2;P002;Filtro de Café      ;29.9;2;10.00%;2025-08-10;60;0;60
+3;P003;Moedor Slim         ;159;1;10.00%;0017-02-14;159;0;159
+4;P001;Cafeteira X         ;199.9;1;0.00% ;0017-02-14;200;0;200
+5;P999;Desconhecido        ;10;1;0.00% ;0007-07-18;10;0;10
+6;P004;Liquidificador Turbo;249.9;1;10.00%;2025-08-12;250;0;250
+7;P005;Torradeira Pop      ;139.9;1;0.00% ;2025-08-12;140;0;140
+8;P002;Filtro de Café      ;29.9;3;10.00%;2025-08-12;90;0;90
+9;P006;Mixer Power         ;199;2;10.00%;0018-02-15;398;0;398
+10;P007;Panela Elétrica     ;299;1;10.00%;0018-02-15;299;0;299
+11;P001;Cafeteira X         ;199.9;1;0.00% ;2025-08-13;200;0;200
+12;P008;Batedeira Light     ;189.9;1;10.00%;0019-02-15;190;0;190
+13;P005;Torradeira Pop      ;139.9;2;10.00%;2025-08-13;280;0;280
+14;P009;Sanduicheira Duo    ;159.9;1;10.00%;0019-02-15;160;0;160
+15;P010;Copo Térmico        ;59.9;2;0.00% ;0019-02-15;120;0;120
+16;P011;Escorredor Inox     ;89.9;1;0.00% ;2025-08-14;90;0;90
+17;P003;Moedor Slim         ;159;1;10.00%;0020-02-15;159;0;159
+18;P009;Sanduicheira Duo    ;159.9;1;10.00%;2025-08-14;160;0;160
+19;P004;Liquidificador Turbo;249.9;1;0.00% ;2025-08-14;250;0;250
+20;P002;Filtro de Café      ;29.9;4;10.00%;0021-02-14;120;0;120

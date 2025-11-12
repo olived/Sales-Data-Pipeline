@@ -1,0 +1,21 @@
+id_venda;data_venda;cliente_nome;cliente_cpf;produto_codigo;produto_nome;categoria;preco_unitario;quantidade;desconto_pct;data_venda_padronizada
+1;2025/08/10;Maria Silva   ;12345678901;P001;Cafeteira X         ;Eletro    ;199.9 ;1;0;2025-08-10
+2;10-08-2025;João Souza    ;98765432100;P002;Filtro de Café      ;Cozinha   ;29.9  ;2;0.1;2025-08-10
+3;2025-08-11;Ana Paula     ;11122233344;P003;Moedor Slim         ;Eletro    ;159   ;1;0.1;0017-02-14
+4;11/08/2025;Carlos Lima   ;55566677788;P001;Cafeteira X         ;Eletro    ;199.9 ;1;0;0017-02-14
+5;2025-13-01;Erro Data     ;0;P999;Desconhecido        ;Outros    ;10    ;1;0;0007-07-18
+6;2025/08/12;Paula Vieira  ;11133355566;P004;Liquidificador Turbo;Eletro    ;249.9 ;1;0.1;2025-08-12
+7;2025/08/12;Lucas Martins ;22244466677;P005;Torradeira Pop      ;Cozinha   ;139.9 ;1;0;2025-08-12
+8;12-08-2025;Maria Silva   ;12345678901;P002;Filtro de Café      ;Cozinha   ;29.9  ;3;0.1;2025-08-12
+9;2025-08-12;Ricardo Souza ;33355577799;P006;Mixer Power         ;Eletro    ;199   ;2;0.1;0018-02-15
+10;2025-08-12;Ana Paula     ;11122233344;P007;Panela Elétrica     ;Cozinha   ;299   ;1;0.1;0018-02-15
+11;2025/08/13;Camila Santos ;88899900011;P001;Cafeteira X         ;Eletro    ;199.9 ;1;0;2025-08-13
+12;13/08/2025;Felipe Almeida;77788899922;P008;Batedeira Light     ;Eletro    ;189.9 ;1;0.1;0019-02-15
+13;13-08-2025;Carlos Lima   ;55566677788;P005;Torradeira Pop      ;Cozinha   ;139.9 ;2;0.1;2025-08-13
+14;2025-08-13;Paula Vieira  ;11133355566;P009;Sanduicheira Duo    ;Cozinha   ;159.9 ;1;0.1;0019-02-15
+15;2025-08-13;Lucas Martins ;22244466677;P010;Copo Térmico        ;Utilidades;59.9  ;2;0;0019-02-15
+16;14-08-2025;Maria Silva   ;12345678901;P011;Escorredor Inox     ;Utilidades;89.9  ;1;0;2025-08-14
+17;14/08/2025;Ricardo Souza ;33355577799;P003;Moedor Slim         ;Eletro    ;159   ;1;0.1;0020-02-15
+18;2025/08/14;Camila Santos ;88899900011;P009;Sanduicheira Duo    ;Cozinha   ;159.9 ;1;0.1;2025-08-14
+19;14-08-2025;João Souza    ;98765432100;P004;Liquidificador Turbo;Eletro    ;249.9 ;1;0;2025-08-14
+20;2025-08-15;Ana Paula     ;11122233344;P002;Filtro de Café      ;Cozinha   ;29.9  ;4;0.1;0021-02-14
