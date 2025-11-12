@@ -60,27 +60,32 @@ O pipeline foi construído seguindo o conceito **Medallion Architecture**, com t
 Sales Data Pipeline/
 │
 ├── data/
-│ ├── bronze/
-│ │ ├── vendas_raw.csv
-│ │ └── vendas_bronze.csv
-│ ├── silver/
-│ │ └── vendas_silver.csv
-│ └── gold/
-│ ├── dim_cliente.csv
-│ ├── dim_produto.csv
-│ └── fato_vendas.csv
+│   ├── bronze/
+│   │   ├── vendas_raw.csv
+│   │   └── vendas_bronze.csv
+│   │
+│   ├── silver/
+│   │   └── vendas_silver.csv
+│   │
+│   └── gold/
+│       ├── dim_cliente.csv
+│       ├── dim_produto.csv
+│       └── fato_vendas.csv
 │
 ├── transformations/
-│ ├── Sales Data Pipeline - Bronze.ktr
-│ ├── Sales Data Pipeline - Silver.ktr
-│ └── Sales Data Pipeline - Gold.ktr
+│   ├── Sales Data Pipeline - Bronze.ktr
+│   ├── Sales Data Pipeline - Silver.ktr
+│   └── Sales Data Pipeline - Gold.ktr
 │
-└── docs/
-├── README.md
-└── images/
-├── bronze_overview.png
-├── silver_overview.png
-└── gold_overview.png
+├── docs/
+│   ├── README.md
+│   └── images/
+│       ├── bronze_overview.png
+│       ├── silver_overview.png
+│       └── gold_overview.png
+│
+├── .gitignore
+└── LICENSE
 
 
 ---
